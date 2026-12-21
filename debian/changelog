@@ -1,3 +1,11 @@
+vaultwarden (1.38.0-1) unstable; urgency=medium
+
+  * update to [1.38.0](https://github.com/dani-garcia/vaultwarden/releases/tag/1.38.0), contains security fixes!
+  * drop libssl-dev build dependency
+  * refresh patches
+
+ -- dionysius <dragon.dionysius@gmail.com>  Mon, 21 Dec 2026 17:07:54 +0100
+
 vaultwarden (1.37.5-2) unstable; urgency=medium
 
   * Units: order after a local database
