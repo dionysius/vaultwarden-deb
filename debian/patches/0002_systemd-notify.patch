@@ -7,7 +7,7 @@ Author: dionysius <dragon.dionysius@gmail.com>
 Forwarded: not-yet
 --- a/src/main.rs
 +++ b/src/main.rs
-@@ -596,6 +596,7 @@
+@@ -588,6 +588,7 @@ async fn launch_rocket(pool: db::DbPool, extra_debug: bool) -> Result<(), Error>
          .attach(util::AppHeaders())
          .attach(util::Cors())
          .attach(util::BetterLogging::new(extra_debug, basepath))
@@ -15,7 +15,7 @@ Forwarded: not-yet
          .ignite()
          .await?;
  
-@@ -658,6 +659,29 @@
+@@ -650,6 +651,29 @@ fn spawn_shutdown_signal_handler() {
      });
  }
  
